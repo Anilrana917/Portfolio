@@ -8998,7 +8998,7 @@ h1, h2, h3, h4, h5,
       .project .overlay {
         opacity: .2; } }
   .project .text {
-    max-width: 80%;
+    max-width: 90%;
     z-index: 1;
     opacity: 0;
     -moz-transition: all 0.3s ease;
@@ -9009,9 +9009,9 @@ h1, h2, h3, h4, h5,
     .project .text h3 {
       font-size: 20px; }
       .project .text h3 a {
-        color: #fff; }
+        color: #000; }
     .project .text span {
-      color: rgba(255, 255, 255, 0.8);
+      color: black;
       text-transform: uppercase;
       letter-spacing: 2px;
       font-size: 12px;
@@ -9020,7 +9020,7 @@ h1, h2, h3, h4, h5,
       .project .text {
         opacity: 1; }
         .project .text span {
-          color: rgba(255, 255, 255, 0.8); } }
+          color: black; } }
   .project:hover .overlay, .project:focus .overlay {
     opacity: .9; }
   .project:hover .text, .project:focus .text {
